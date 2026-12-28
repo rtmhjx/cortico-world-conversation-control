@@ -5,9 +5,9 @@ World **0.1.4** · Gateway **0.1.9** · Shared core **0.1.0** · Review date **2
 
 ## 首先阅读：安全风险 / Read first: security risks
 
-**这是能驱动已有 AI 会话执行工作的控制桥接。安装包已通过本机验证，但不是通用安装器，也没有取得完整稳定版验收。建议先在私有仓库评审。**
+**这是能驱动已有 AI 会话执行工作的控制桥接。安装包已通过本机验证，但不是通用安装器，也没有取得完整稳定版验收。此仓库现已公开，评审时请只提交合成测试数据和已脱敏的日志。**
 
-**This bridge can cause existing AI sessions to perform work. Its packages have been checked on the existing local installation. It is not a universal installer or an accepted stable release. Start with private repository review.**
+**This bridge can cause existing AI sessions to perform work. Its packages have been checked on the existing local installation. It is not a universal installer or an accepted stable release. This repository is public. Share only synthetic test data and redacted logs during review.**
 
 | 风险 / Risk | 必须理解的边界 / Boundary |
 |---|---|
@@ -312,6 +312,6 @@ An allowlist includes source, synthetic tests, disabled examples, compiled artif
 
 Component manifests declare MIT, but the original workbench lacks a complete root LICENSE and third-party notices. This candidate preserves metadata without making a new licensing decision. Resolve those files before public publication; see `LICENSING.md`. File issues with synthetic reproductions, versions and redacted errors, not private ledgers or QQ conversations.
 
-**发布级别 / Publication class:** 本快照是实验评审候选，适合用户批准的私有仓库评审和备份，不能标为稳定版。快照生成时尚未远程上传；此后上传状态以 GitHub 仓库与提交记录为准。本目录可作为独立反向控制项目；两个正向记忆 World 由其他项目分别准备，不在此合并。上游 issue 与公开 Release 需要另行安排。
+**发布级别 / Publication class:** 截至 2026-12-29，仓库公开提供实验评审快照。稳定版验收和许可整理仍在待办清单中，详见 [评审状态](RELEASE-STATUS.md)。本目录可作为独立反向控制项目；两个正向记忆 World 由其他项目分别准备，不在此合并。上游 issue 与公开 Release 需要另行安排。
 
-This experimental review snapshot is suitable for user-approved private repository review and backup, not stable-release labeling. It had not been uploaded when generated; subsequent upload status is recorded in GitHub commits. This is an independent reverse-control project. The two forward memory Worlds are prepared separately and are not merged here. Upstream issues and public Releases require a separate publication decision.
+As of 2026-12-29, this repository publicly hosts an experimental review snapshot. Stable-release acceptance and licensing work remain open. See [release status](RELEASE-STATUS.md). This is an independent reverse-control project. The two forward memory Worlds are prepared separately and are not merged here. Upstream issues and public Releases require a separate publication decision.

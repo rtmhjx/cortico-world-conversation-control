@@ -1,9 +1,12 @@
 # 发布评审状态 / Release review status
 
-日期 / Date: **2026-10-13, Asia/Shanghai**  
-建议 / Recommendation: **私有仓库评审与备份 / Private repository review and backup**  
+快照日期 / Snapshot date: **2026-10-13, Asia/Shanghai**
+发布阶段 / Stage: **公开评审候选 / Public review candidate**
 正式稳定版 / Stable release: **未就绪 / Not ready**  
-远程状态 / Remote state: **生成时未上传；用户已授权私有 GitHub 备份，此后状态以仓库提交为准 / Not uploaded at generation; user authorized private GitHub backup; see subsequent repository commits**
+
+截至 2026-12-29，[GitHub 仓库](https://github.com/rtmhjx/cortico-world-conversation-control) 公开可见。下表保留 2026-10-13 的验收记录。运行 `node --test verify-manifest.test.mjs` 可核对当前评审文件及安装包的摘要。
+
+As of 2026-12-29, the repository is public. The table records the original October review. Run `node --test verify-manifest.test.mjs` to check the current review files and release archives.
 
 | 核验 / Evidence | 状态 / Status |
 |---|---|

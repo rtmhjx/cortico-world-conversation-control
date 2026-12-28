@@ -2,7 +2,9 @@
   "schema": 1,
   "generatedAt": "2026-10-13T15:43:08.821Z",
   "repository": "rtmhjx/cortico-world-conversation-control",
-  "visibility": "private",
+  "visibility": "public",
+  "visibilityAtGeneration": "private",
+  "visibilityCheckedOn": "2026-12-29",
   "kind": "packaged-source-review",
   "sourceTreeInside": "dsh-cortico-conversation-control-review-20261013-r3.zip",
   "versions": {
@@ -13,8 +15,8 @@
   "files": [
     {
       "path": "README.md",
-      "bytes": 48186,
-      "sha256": "48295d2a5084655dd9f9cc9fd9172942e93351057d68f6c6d3ed1084288bf5b5"
+      "bytes": 48199,
+      "sha256": "dcc9cd13e7c7e049f190e8fc78654803407eff250d872f3d5229b84d38821c3b"
     },
     {
       "path": "SECURITY.md",
@@ -28,8 +30,8 @@
     },
     {
       "path": "RELEASE-STATUS.md",
-      "bytes": 3746,
-      "sha256": "df9f4ff646b0e2a244a14d4e00db6480e406c44309fb33530eea38f22479fe11"
+      "bytes": 3948,
+      "sha256": "69f73412930507f2855e1d3ba3b9d6c9ae651c023649abc2dc34c1d4e60e8082"
     },
     {
       "path": "CONVERSATION-CONTROL-HANDOFF.md",
